@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="tr">	
-<head>
-    <meta charset="UTF-8">
+<html lang="tr">
+<head>	
+    <meta charset="UTF-8">	
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dubai Vize - Profesyonel Vize Danışmanlığı</title>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.js"></script>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/tailwindcss/2.2.19/tailwind.min.css" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
     <style>
-        .gradient-bg {
-            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #fbbf24 100%);
+        .gradient-bg { 
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #fbbf24 100%); 
         }
         .gold-text { color: #fbbf24; }
         .dubai-blue { background: linear-gradient(90deg, #1e40af, #3b82f6); }
@@ -24,6 +24,7 @@
     </style>
 </head>
 <body class="bg-gray-50">
+    <!-- Navigation -->
     <nav class="dubai-blue text-white shadow-lg sticky top-0 z-50">
         <div class="container mx-auto px-4">
             <div class="flex justify-between items-center py-4">
@@ -38,10 +39,14 @@
                     <button onclick="switchToSection('contact')" class="hover:text-yellow-300 transition">İletişim</button>
                     <button onclick="switchToSection('application')" class="bg-yellow-500 px-4 py-2 rounded-full text-blue-900 font-semibold hover:bg-yellow-400 transition">Başvuru</button>
                 </div>
-                </div>
+                <button onclick="switchToSection('admin')" class="bg-gray-700 px-3 py-2 rounded text-sm hover:bg-gray-600 transition">
+                    <i class="fas fa-user-shield"></i> Admin
+                </button>
+            </div>
         </div>
     </nav>
 
+    <!-- Home Section -->
     <section id="home" class="section">
         <div class="gradient-bg text-white py-20">
             <div class="container mx-auto px-4 text-center">
@@ -65,6 +70,7 @@
                 </div>
             </div>
         </div>
+
         <div class="py-16 bg-white">
             <div class="container mx-auto px-4">
                 <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Neden Bizi Seçmelisiniz?</h2>
@@ -89,6 +95,7 @@
         </div>
     </section>
 
+    <!-- Services Section -->
     <section id="services" class="section hidden">
         <div class="py-16 bg-gray-50">
             <div class="container mx-auto px-4">
@@ -121,6 +128,7 @@
         </div>
     </section>
 
+    <!-- About Section -->
     <section id="about" class="section hidden">
         <div class="py-16 bg-white">
             <div class="container mx-auto px-4">
@@ -130,7 +138,7 @@
                         <div>
                             <h3 class="text-2xl font-semibold mb-4 text-left">Deneyim ve Güven</h3>
                             <p class="text-gray-600 text-left mb-4">
-                                5 yıldan fazla deneyimimizle binlerce kişinin Dubai hayalini gerçekleştirdik.
+                                5 yıldan fazla deneyimimizle binlerce kişinin Dubai hayalini gerçekleştirdik. 
                                 Profesyonel ekibimiz, her başvuruyu özenle değerlendirerek size en iyi hizmeti sunar.
                             </p>
                             <div class="grid grid-cols-2 gap-4 text-left">
@@ -162,6 +170,7 @@
         </div>
     </section>
 
+    <!-- Contact Section -->
     <section id="contact" class="section hidden">
         <div class="py-16 bg-gray-50">
             <div class="container mx-auto px-4">
@@ -217,6 +226,7 @@
         </div>
     </section>
 
+    <!-- Application Form Section -->
     <section id="application" class="section hidden">
         <div class="py-16 bg-gradient-to-br from-blue-50 to-yellow-50">
             <div class="container mx-auto px-4">
@@ -230,6 +240,7 @@
                             </p>
                         </div>
                     </div>
+                    
                     <div class="bg-white rounded-xl shadow-lg p-8">
                         <form id="applicationForm">
                             <div class="grid md:grid-cols-2 gap-6">
@@ -242,14 +253,17 @@
                                     <input type="text" name="lastName" required class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200">
                                 </div>
                             </div>
+                            
                             <div class="mt-6">
                                 <label class="block text-gray-700 font-semibold mb-2">Telefon Numarası *</label>
                                 <input type="tel" name="phone" required placeholder="+90 555 123 4567" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200">
                             </div>
+                            
                             <div class="mt-6">
                                 <label class="block text-gray-700 font-semibold mb-2">E-mail Adresi *</label>
                                 <input type="email" name="email" required class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-200">
                             </div>
+                            
                             <div class="mt-6">
                                 <label class="block text-gray-700 font-semibold mb-3">Uçak Biletiniz Var mı? *</label>
                                 <div class="flex space-x-6">
@@ -263,6 +277,7 @@
                                     </label>
                                 </div>
                             </div>
+                            
                             <div class="mt-6">
                                 <label class="block text-gray-700 font-semibold mb-3">Otel Rezervasyonunuz Var mı? *</label>
                                 <div class="flex space-x-6">
@@ -276,6 +291,7 @@
                                     </label>
                                 </div>
                             </div>
+                            
                             <button type="submit" class="w-full mt-8 bg-gradient-to-r from-blue-600 to-purple-600 text-white py-4 rounded-lg font-semibold text-lg hover:from-blue-700 hover:to-purple-700 transition transform hover:scale-105">
                                 <i class="fas fa-paper-plane mr-2"></i>Danışmana Bağlan
                             </button>
@@ -286,9 +302,11 @@
         </div>
     </section>
 
+    <!-- Admin Section -->
     <section id="admin" class="section hidden">
         <div class="py-8">
             <div class="container mx-auto px-4">
+                <!-- Admin Login -->
                 <div id="adminLogin" class="max-w-md mx-auto bg-white rounded-lg shadow-lg p-8">
                     <h2 class="text-2xl font-bold text-center mb-6 text-gray-800">
                         <i class="fas fa-user-shield mr-2"></i>Admin Girişi
@@ -309,6 +327,7 @@
                     </form>
                 </div>
 
+                <!-- Admin Dashboard -->
                 <div id="adminDashboard" class="hidden">
                     <div class="flex justify-between items-center mb-6">
                         <h2 class="text-3xl font-bold text-gray-800">
@@ -319,6 +338,7 @@
                         </button>
                     </div>
 
+                    <!-- Stats -->
                     <div class="grid md:grid-cols-4 gap-6 mb-8">
                         <div class="bg-blue-500 text-white rounded-lg p-6">
                             <div class="flex items-center justify-between">
@@ -358,6 +378,7 @@
                         </div>
                     </div>
 
+                    <!-- Applications Table -->
                     <div class="bg-white rounded-lg shadow-lg overflow-hidden">
                         <div class="px-6 py-4 bg-gray-50 border-b">
                             <h3 class="text-lg font-semibold text-gray-800">Başvuru Listesi (Son başvurular üstte)</h3>
@@ -372,7 +393,7 @@
                                         <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Email</th>
                                         <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Uçak</th>
                                         <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Otel</th>
-                                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">İşlem</th>
+                                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">İletişim</th>
                                     </tr>
                                 </thead>
                                 <tbody id="applicationsTable" class="bg-white divide-y divide-gray-200">
@@ -382,8 +403,10 @@
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
+    <!-- Success Modal -->
     <div id="successModal" class="modal fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
         <div class="bg-white rounded-lg p-8 max-w-md w-full mx-4 transform transition-all duration-300">
             <div class="text-center">
@@ -543,73 +566,44 @@
             showModal();
             
             console.log('Application submitted successfully');
-            // If admin is logged in, refresh the table
-            if (isAdminLoggedIn) {
-                renderApplications();
-                updateStats();
-            }
         }
 
-        // Admin login functionality
+        // Handle admin login
         function handleAdminLogin(event) {
             event.preventDefault();
-            const username = event.target.username.value;
-            const password = event.target.password.value;
+            console.log('Admin login attempt');
+
+            const formData = new FormData(event.target);
+            const username = formData.get('username').trim();
+            const password = formData.get('password').trim();
 
             if (username === 'admin' && password === 'admin123') {
+                console.log('Admin login successful');
                 isAdminLoggedIn = true;
+                
                 document.getElementById('adminLogin').classList.add('hidden');
                 document.getElementById('adminDashboard').classList.remove('hidden');
-                renderApplications();
-                updateStats();
-                console.log('Admin logged in');
+                
+                loadAdminDashboard();
             } else {
-                alert('Yanlış kullanıcı adı veya şifre!');
+                alert('Hatalı kullanıcı adı veya şifre!\n\nDoğru bilgiler:\nKullanıcı: admin\nŞifre: admin123');
             }
         }
 
         // Admin logout
-        function handleLogout() {
+        function handleAdminLogout() {
+            console.log('Admin logout');
             isAdminLoggedIn = false;
-            document.getElementById('adminLogin').classList.remove('hidden');
+            
             document.getElementById('adminDashboard').classList.add('hidden');
-            console.log('Admin logged out');
+            document.getElementById('adminLogin').classList.remove('hidden');
         }
 
-        // Render applications table
-        function renderApplications() {
-            const tableBody = document.getElementById('applicationsTable');
-            tableBody.innerHTML = '';
-            applications.forEach(app => {
-                const row = document.createElement('tr');
-                row.classList.add('admin-row', 'hover:bg-gray-50', 'transition');
-                if (app.contacted) {
-                    row.classList.add('contacted');
-                }
-                row.innerHTML = `
-                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">${app.createdAt}</td>
-                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900 font-semibold">${app.firstName} ${app.lastName}</td>
-                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">${app.phone}</td>
-                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">${app.email}</td>
-                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
-                        <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full ${app.flightTicket === 'yes' ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'}">
-                            ${app.flightTicket === 'yes' ? 'Var' : 'Yok'}
-                        </span>
-                    </td>
-                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">
-                        <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full ${app.hotelReservation === 'yes' ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'}">
-                            ${app.hotelReservation === 'yes' ? 'Var' : 'Yok'}
-                        </span>
-                    </td>
-                    <td class="px-6 py-4 whitespace-nowrap text-right text-sm font-medium">
-                        <button onclick="toggleContacted(${app.id})" class="inline-flex items-center px-3 py-1 border border-transparent text-sm font-medium rounded-md shadow-sm text-white ${app.contacted ? 'bg-green-600 hover:bg-green-700' : 'bg-blue-600 hover:bg-blue-700'} focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-${app.contacted ? 'green' : 'blue'}-500">
-                            <i class="fas ${app.contacted ? 'fa-check' : 'fa-phone'} mr-2"></i>
-                            ${app.contacted ? 'İletişime Geçildi' : 'İletişime Geç'}
-                        </button>
-                    </td>
-                `;
-                tableBody.appendChild(row);
-            });
+        // Load admin dashboard
+        function loadAdminDashboard() {
+            console.log('Loading admin dashboard');
+            updateStats();
+            loadApplicationsTable();
         }
 
         // Update statistics
@@ -618,53 +612,165 @@
             const contacted = applications.filter(app => app.contacted).length;
             const pending = total - contacted;
             
-            const today = new Date();
-            const firstDayOfMonth = new Date(today.getFullYear(), today.getMonth(), 1);
-            const monthly = applications.filter(app => {
-                const appDate = new Date(app.createdAt.replace(',', ''));
-                return appDate >= firstDayOfMonth;
+            const now = new Date();
+            const thisMonth = applications.filter(app => {
+                const appDate = new Date(app.createdAt);
+                return appDate.getMonth() === now.getMonth() && 
+                       appDate.getFullYear() === now.getFullYear();
             }).length;
 
             document.getElementById('totalApplications').textContent = total;
             document.getElementById('contactedApplications').textContent = contacted;
             document.getElementById('pendingApplications').textContent = pending;
-            document.getElementById('monthlyApplications').textContent = monthly;
+            document.getElementById('monthlyApplications').textContent = thisMonth;
         }
 
-        // Toggle contacted status
-        function toggleContacted(id) {
-            const app = applications.find(a => a.id === id);
-            if (app) {
-                app.contacted = !app.contacted;
+        // Load applications table
+        function loadApplicationsTable() {
+            const tableBody = document.getElementById('applicationsTable');
+            tableBody.innerHTML = '';
+
+            if (applications.length === 0) {
+                tableBody.innerHTML = `
+                    <tr>
+                        <td colspan="7" class="px-6 py-8 text-center text-gray-500">
+                            <i class="fas fa-inbox text-4xl mb-2"></i>
+                            <p>Henüz başvuru bulunmamaktadır.</p>
+                        </td>
+                    </tr>
+                `;
+                return;
+            }
+
+            applications.forEach(app => {
+                const row = document.createElement('tr');
+                row.className = `admin-row ${app.contacted ? 'contacted' : ''} hover:bg-gray-50 transition`;
+                
+                row.innerHTML = `
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">${app.createdAt}</td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">
+                        <i class="fas fa-user text-gray-400 mr-2"></i>
+                        ${app.firstName} ${app.lastName}
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">
+                        <a href="tel:${app.phone}" class="text-blue-600 hover:underline">
+                            <i class="fas fa-phone text-gray-400 mr-2"></i>${app.phone}
+                        </a>
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">
+                        <a href="mailto:${app.email}" class="text-blue-600 hover:underline">
+                            <i class="fas fa-envelope text-gray-400 mr-2"></i>${app.email}
+                        </a>
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium ${
+                            app.flightTicket === 'yes' ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'
+                        }">
+                            <i class="fas ${app.flightTicket === 'yes' ? 'fa-check' : 'fa-times'} mr-1"></i>
+                            ${app.flightTicket === 'yes' ? 'Evet' : 'Hayır'}
+                        </span>
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">
+                        <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-medium ${
+                            app.hotelReservation === 'yes' ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'
+                        }">
+                            <i class="fas ${app.hotelReservation === 'yes' ? 'fa-check' : 'fa-times'} mr-1"></i>
+                            ${app.hotelReservation === 'yes' ? 'Evet' : 'Hayır'}
+                        </span>
+                    </td>
+                    <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900">
+                        <label class="inline-flex items-center cursor-pointer">
+                            <input type="checkbox" ${app.contacted ? 'checked' : ''} 
+                                   onchange="toggleContactStatus(${app.id})"
+                                   class="form-checkbox h-4 w-4 text-blue-600 rounded">
+                            <span class="ml-2 text-sm font-medium ${app.contacted ? 'text-green-600' : 'text-yellow-600'}">
+                                <i class="fas ${app.contacted ? 'fa-phone-alt' : 'fa-clock'} mr-1"></i>
+                                ${app.contacted ? 'İletişim Kuruldu' : 'Bekliyor'}
+                            </span>
+                        </label>
+                    </td>
+                `;
+                
+                tableBody.appendChild(row);
+            });
+        }
+
+        // Toggle contact status
+        function toggleContactStatus(appId) {
+            const appIndex = applications.findIndex(app => app.id === appId);
+            if (appIndex !== -1) {
+                applications[appIndex].contacted = !applications[appIndex].contacted;
                 saveData();
-                renderApplications();
-                updateStats();
+                loadAdminDashboard();
+                console.log('Contact status toggled for application:', appId);
             }
         }
 
-        // Event Listeners
-        document.addEventListener('DOMContentLoaded', () => {
-            initData();
-            switchToSection('home');
-            document.getElementById('applicationForm').addEventListener('submit', handleApplicationSubmit);
-            document.getElementById('contactForm').addEventListener('submit', (e) => {
-                e.preventDefault();
-                alert('Mesajınız başarıyla gönderildi!');
-                e.target.reset();
-            });
-            document.getElementById('closeModalBtn').addEventListener('click', hideModal);
-            document.getElementById('adminLoginForm').addEventListener('submit', handleAdminLogin);
-            document.getElementById('logoutBtn').addEventListener('click', handleLogout);
+        // Handle contact form
+        function handleContactSubmit(event) {
+            event.preventDefault();
+            alert('Mesajınız gönderildi! En kısa sürede dönüş yapacağız.');
+            event.target.reset();
+        }
 
-            // Klavye kısayolu dinleyicisi
-            document.addEventListener('keydown', (event) => {
-                if (event.ctrlKey && event.shiftKey && event.key === 'F') {
-                    event.preventDefault();
-                    switchToSection('admin');
-                }
-            });
+        // Initialize when page loads
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('🚀 Dubai Vize System initializing...');
+            
+            // Initialize data
+            initData();
+            
+            // Show home section
+            switchToSection('home');
+            
+            // Attach event listeners
+            const applicationForm = document.getElementById('applicationForm');
+            if (applicationForm) {
+                applicationForm.addEventListener('submit', handleApplicationSubmit);
+                console.log('✅ Application form listener attached');
+            }
+            
+            const adminLoginForm = document.getElementById('adminLoginForm');
+            if (adminLoginForm) {
+                adminLoginForm.addEventListener('submit', handleAdminLogin);
+                console.log('✅ Admin login form listener attached');
+            }
+            
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', handleContactSubmit);
+                console.log('✅ Contact form listener attached');
+            }
+            
+            const closeModalBtn = document.getElementById('closeModalBtn');
+            if (closeModalBtn) {
+                closeModalBtn.addEventListener('click', hideModal);
+                console.log('✅ Modal close button listener attached');
+            }
+            
+            const logoutBtn = document.getElementById('logoutBtn');
+            if (logoutBtn) {
+                logoutBtn.addEventListener('click', handleAdminLogout);
+                console.log('✅ Logout button listener attached');
+            }
+            
+            // Click outside modal to close
+            const modal = document.getElementById('successModal');
+            if (modal) {
+                modal.addEventListener('click', function(e) {
+                    if (e.target === modal) {
+                        hideModal();
+                    }
+                });
+            }
+            
+            console.log('✅ System ready! Applications:', applications.length);
         });
+
+        // Make functions globally available
+        window.switchToSection = switchToSection;
+        window.toggleContactStatus = toggleContactStatus;
     </script>
-</body>
-</html>
+
+
 
